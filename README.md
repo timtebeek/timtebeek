@@ -9,8 +9,8 @@ When not at work you'll find me traveling, bouldering, snowboarding, mountainbik
 Occasionally I get to present at conferences & meetups.
 Here's an overview of talks and workshops over the years — 75+ appearances across 17 countries since 
 
-### [Building a parser for fun and profit](https://devoxx.be/)
-* 🇧🇪 Antwerp, [Devoxx Belgium 2026](https://devoxx.be/), 30 minutes
+### [Building a parser for fun and profit](https://m.devoxx.com/events/dvbe26/talks/25017/building-a-parser-for-fun-and-profit)
+* 🇧🇪 Antwerp, [Devoxx Belgium 2026](https://m.devoxx.com/events/dvbe26/talks/25017/building-a-parser-for-fun-and-profit), 30 minutes
 
 ### [Deterministic modernization in an age of AI](https://www.devoxx.co.uk/talk/?id=21769)
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 London, [Devoxx UK 2026](https://www.devoxx.co.uk/talk/?id=21769), 40 minutes [📽️](https://www.youtube.com/watch?v=9bBbkkU1dds)

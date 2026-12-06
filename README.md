@@ -12,7 +12,7 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 ### [Deterministic modernization in an age of AI](https://www.devoxx.co.uk/talk/?id=21769)
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 London, [Devoxx UK 2026](https://www.devoxx.co.uk/talk/?id=21769), 40 minutes [📽️](https://www.youtube.com/watch?v=9bBbkkU1dds)
 * 🇫🇷 Paris, [Devoxx France 2026](https://www.devoxx.fr/), 45 minutes
- 
+
 ### [Prepare Your Next Spring Boot Migration](https://www.devoxx.co.uk/talk/?id=20591)
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 London, [Devoxx UK 2026](https://www.devoxx.co.uk/talk/?id=20591), 90 minutes
 * 🇪🇸 Barcelona, [Spring I/O 2026](https://2026.springio.net/sessions/), 180 minutes
@@ -26,7 +26,7 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 ### [Better Assertions with AssertJ](https://sessionize.com/s/timtebeek/better-assertions-with-assertj/133842)
 * 🇳🇱 Arnhem, [Arnhem JUG April 2026](https://www.meetup.com/arnhemjug/events/314089987), 60 minutes
 * 🇩🇪 Cologne, [JCON Europe 2026](https://schedule.jcon.one/2026), 45 minutes
-* 🇺🇸 Atlanta, [DevNexus 2026](https://devnexus.com/events/better-assertions-with-assertj), 50 minutes
+* 🇺🇸 Atlanta, [DevNexus 2026](https://devnexus.com/), 50 minutes
 * 🇳🇱 Leeuwarden, [JUG Noord November 2025](https://www.meetup.com/jug-noord/events/311167534), 50 minutes
 * 🇪🇸 Barcelona, [Spring I/O 2025](https://2025.springio.net/sessions/better-assertions-with-assertj/), 50 minutes [📽️](https://youtu.be/k7sXn1v4fYc)
 
@@ -42,28 +42,28 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 * 🇳🇱 Utrecht, [Full Stack Conference 2025](https://www.fullstackconference.nl/), 50 minutes
 
 ### [Fundamentals of Migration Engineering with OpenRewrite](https://sessionize.com/s/timtebeek/fundamentals-of-migration-engineering-with-openrew/89846) (workshop)
-* 🇺🇸 Miami, [Code Remix Summit 2025](https://coderemix.ai/session?id=51866), all day
+* 🇺🇸 Miami, [Code Remix Summit 2025](https://coderemix.ai/), all day
 * 🇵🇹 Coimbra, [JNation 2024](https://jnation.pt/workshops/), 210 minutes
 * 🇪🇸 Barcelona, [Spring I/O 2024](https://2024.springio.net/sessions/fundamentals-of-migration-engineering-with-openrewrite-workshop/), 110 minutes
 * 🇫🇷 Paris, [Devoxx France 2024](https://m.devoxx.com/events/devoxxfr2024/talks/25633/fundamentals-of-migration-engineering-with-openrewrite), 120 minutes
 
 ### [Generative AI on millions of lines of code; a recipe for success?](https://sessionize.com/s/timtebeek/generative-ai-on-millions-of-lines-of-code-a-recip/105435)
 * 🇩🇪 Nürburg, [JavaLand 2025](https://meine.doag.org/events/javaland/2025/agenda/#agendaId.5265), 40 minutes
-* 🇳🇱 Ede, [JFall 2024](https://2024.jfall.nl/speakers-2024/), 50 minutes [📽️](https://www.youtube.com/watch?v=ADXoXjkmJj0)
+* 🇳🇱 Ede, [JFall 2024](https://jfall.nl/), 50 minutes [📽️](https://www.youtube.com/watch?v=ADXoXjkmJj0)
 
 ### [Ask me anything on OpenRewrite](https://programme.miniconf.io/sessions/episode-x/2025-01-05/)
 * 🇳🇱 's Hertogenbosch, [mini.CONF Episode X 2025](https://programme.miniconf.io/episode-x/), 15 minutes
 
 ### [Transforming Code with OpenRewrite and Refaster](https://sessionize.com/s/timtebeek/transforming-code-with-openrewrite-and-refaster/89847) (workshop)
-* 🇳🇱 Ede, [JFall 2024](https://2024.jfall.nl/speakers-2024/), 240 minutes
+* 🇳🇱 Ede, [JFall 2024](https://jfall.nl/), 240 minutes
 * 🇧🇪 Antwerp, [Devoxx Belgium 2024](https://devoxx.be/), 180 minutes
 * 🇩🇪 Cologne, [JCON Europe 2024](https://jconeurope2024.sched.com/event/1Z2tI), 240 minutes
 
 ### [Write your custom OpenRewrite recipes](https://sessionize.com/s/timtebeek/write-your-custom-openrewrite-recipes/105432)
-* 🇩🇪 Köln (online), [Softwerkskammer Köln, February 2025](https://www.meetup.com/de-DE/softwerkskammer-koln/events/305544025/), 100 minutes [📽️](https://www.youtube.com/watch?v=pBcwd9DiSMk)
-* 🇩🇪 Oberpfalz (online), [JUG Oberpfalz, November 2024](https://www.meetup.com/jug-oberpfalz/events/296483639/), 50 minutes
+* 🇩🇪 Cologne (online), [Softwerkskammer Köln February 2025](https://www.meetup.com/de-DE/softwerkskammer-koln/events/305544025/), 100 minutes [📽️](https://www.youtube.com/watch?v=pBcwd9DiSMk)
+* 🇩🇪 Oberpfalz (online), [JUG Oberpfalz November 2024](https://www.meetup.com/jug-oberpfalz/events/296483639/), 50 minutes
 * 🇳🇱 Groningen, [JUG Noord October 2024](https://www.meetup.com/jug-noord/events/301995703), 50 minutes
-* 🇩🇪 Düsseldorf, [OpenValue Düsseldorf Meetup, August 2024](https://www.meetup.com/OpenValue-Dusseldorf/events/302716287), 45 minutes
+* 🇩🇪 Düsseldorf, [OpenValue Düsseldorf Meetup August 2024](https://www.meetup.com/OpenValue-Dusseldorf/events/302716287), 45 minutes
 
 ### [OpenRewrite: à la carte](https://www.meetup.com/belgian-java-user-group/events/303888738/)
 * 🇧🇪 Grimbergen, [Belgian Java User Group October 2024](https://www.meetup.com/belgian-java-user-group/events/303888738/), 60 minutes
@@ -79,16 +79,16 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 
 ### [Maintaining Maven at Scale](https://sessionize.com/s/timtebeek/maintaining-maven-at-scale/74075)
 * 🇷🇴 Bucharest, [DevCon Java 2023](https://edition2023.dev-con.ro/speakers/3-Tim+te+Beek), 45 minutes
-* 🇵🇱 Krakow, [{j}DD 2023](https://jdd.org.pl/lecture_2023/#id=87849), 45 minutes
+* 🇵🇱 Krakow, [{j}DD 2023](https://jdd.org.pl/), 45 minutes
 * 🇲🇦 Agadir, [Devoxx Morocco 2023](https://devoxx.ma/talk/?id=25409), 50 minutes
 * 🇧🇪 Antwerp, [Devoxx Belgium 2023](https://devoxx.be/), 50 minutes [📽️](https://www.youtube.com/watch?v=o3rMdXR2bIU)
 * 🇳🇱 Rotterdam, [Rotterdam JUG September 2023](https://www.meetup.com/rotterdamjug/events/295778651/), 45 minutes
 
 ### [Modernize your money-maker](https://sessionize.com/s/timtebeek/modernize-your-money-maker/74076)
-* 🇳🇱 Ede, [JFall 2023](https://2023.jfall.nl/speakers-2023/), 13 minutes [📽️](https://youtu.be/Jgi-n0w8g0U?si=NlXjOcd422vmtTe2)
+* 🇳🇱 Ede, [JFall 2023](https://jfall.nl/), 13 minutes [📽️](https://youtu.be/Jgi-n0w8g0U?si=NlXjOcd422vmtTe2)
 
 ### [Spring Boot 3 is here: Where are you?](https://2023.springio.net/sessions/spring-boot-3-is-here-where-are-you-workshop/) (workshop)
-* 🇳🇱 Ede, [JFall 2023](https://2023.jfall.nl/speakers-2023/), 120 minutes
+* 🇳🇱 Ede, [JFall 2023](https://jfall.nl/), 120 minutes
 * 🇭🇷 Rovinj, [JavaCro 2023](https://2023.javacro.hr/eng/Program/Spring-Boot-3-is-here-where-are-you), 90 minutes
 * 🇳🇴 Oslo, [JavaZone 2023](https://2023.javazone.no/program/106f0d9f-3d6b-4131-be6b-36612dd29f97), 120 minutes
 * 🇪🇸 Barcelona, [Spring I/O 2023](https://2023.springio.net/sessions/spring-boot-3-is-here-where-are-you-workshop/), 120 minutes
@@ -97,7 +97,7 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 * 🇳🇴 Oslo, [javaBin October 2024](https://www.meetup.com/javabin/events/303885150/), 60 minutes
 * 🇭🇷 Rovinj, [JavaCro 2023](https://2023.javacro.hr/eng/Program/Major-Migrations-Made-Easy), 45 minutes
 * 🇪🇸 Barcelona, [DevBCN 2023](https://www.devbcn.com/2023/talk/429442), 50 minutes
-* 🇳🇱 Utrecht, [JSpring 2023](https://2023.jspring.nl/timetable-2023/), 45 minutes [📽️](https://www.youtube.com/watch?v=jOFfCAleUI8)
+* 🇳🇱 Utrecht, [JSpring 2023](https://jspring.nl/), 45 minutes [📽️](https://www.youtube.com/watch?v=jOFfCAleUI8)
 * 🇩🇪 Cologne, [JCON Europe 2023](https://jconeurope2023.sched.com/event/1K3zc), 50 minutes [📽️](https://www.youtube.com/watch?v=2KosvX287cE)
 * 🇧🇬 Sofia, [jPrime 2023](https://jprime.io/agenda/155), 50 minutes [📽️](https://youtu.be/4EB8DrvXbVQ)
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 London, [Devoxx UK 2023](https://www.devoxx.co.uk/talk/?id=3126), 30 minutes [📽️](https://www.youtube.com/watch?v=Jzgqj1vY2k0)
@@ -111,7 +111,7 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 * 🇵🇱 Krakow, [Devoxx Poland 2022](https://devoxx.pl/), 15 minutes [📽️](https://www.youtube.com/watch?v=rg1TcaHv-24)
 * 🇱🇺 Luxembourg, [VoxxedDays Luxembourg 2022](https://luxembourg.voxxeddays.com/), 15 minutes [📽️](https://www.youtube.com/watch?v=6qLe-tZ9Kv0)
 * 🇪🇸 Barcelona, [Spring I/O 2022](https://2022.springio.net/sessions/major-migrations-made-easy), 50 minutes [📽️](https://www.youtube.com/watch?v=d8xU24x7Jqo)
-* 🇳🇱 Utrecht, [TEQnation 2022](https://teqnation.com/), 15 minutes
+* 🇳🇱 Utrecht, TEQnation 2022, 15 minutes
 * 🇫🇷 Paris, [Devoxx France 2022](https://www.devoxx.fr/), 15 minutes [📽️](https://www.youtube.com/watch?v=r_jFBDTPKSc)
 
 ### [Choose your own adventure with Spring Security](https://github.com/timtebeek/spring-security-workshop) (workshop)
@@ -148,5 +148,5 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 * [Speed your Spring Boot 3.2 migration](https://www.moderne.io/blog/speed-your-spring-boot-3-0-migration)
 * [Migrating from Hamcrest to AssertJ with OpenRewrite and Moderne](https://www.moderne.io/blog/migrating-from-hamcrest-to-assertj-with-openrewrite-and-moderne)
 * [Micronaut framework 4.0 release incorporates auto-upgrade with OpenRewrite recipes](https://www.moderne.io/blog/micronaut-framework-4-0-automated-upgrade-with-openrewrite)
-* [How Axon Framework handles breaking changes through OpenRewrite](https://www.moderne.io/blog/how-axon-framework-handles-breaking-changes-through-openrewrite) 
+* [How Axon Framework handles breaking changes through OpenRewrite](https://www.moderne.io/blog/how-axon-framework-handles-breaking-changes-through-openrewrite)
 * [JDriven blog posts](https://blog.jdriven.com/author/tim-te-beek/)

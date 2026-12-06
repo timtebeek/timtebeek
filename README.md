@@ -7,7 +7,7 @@ When not at work you'll find me traveling, bouldering, snowboarding, mountainbik
 ## Talks & workshops
 
 Occasionally I get to present at conferences & meetups.
-Here's an overview of talks and workshops over the years — 75+ appearances across 17 countries since 
+Here's an overview of talks and workshops over the years — 75+ appearances across 17 countries since 2018.
 
 ### [Deterministic modernization in an age of AI](https://www.devoxx.co.uk/talk/?id=21769)
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 London, [Devoxx UK 2026](https://www.devoxx.co.uk/talk/?id=21769), 40 minutes [📽️](https://www.youtube.com/watch?v=9bBbkkU1dds)
@@ -132,7 +132,7 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 ## Featured
 
 ### Live streams
-* Co-host the [Code Remix Weekly](https://www.youtube.com/@moderne-auto-remediation/streams), for all that's new in OpenRewrite and Moderne.
+* Co-hosted 100+ episodes of [Code Remix Weekly](https://www.youtube.com/@Moderne-and-OpenRewrite/streams) on all that was new in OpenRewrite and Moderne, from 2024 until the series wrapped up in 2026.
 * JNation's [catch up to OpenRewrite, Moderne and the Commonhaus Foundation](https://www.youtube.com/watch?v=2ctX7a7WVCk).
 * Gradle's [Build Propulsion Lab at Devoxx France](https://twitter.com/i/broadcasts/1RDxlldrBWdxL).
 * Quarkus Insights #151: [Get ready for Quarkus 3.7+: Auto-migrate to Java 17+ now using OpenRewrite](https://youtube.com/live/BlJk1-SNv9s).

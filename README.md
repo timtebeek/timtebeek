@@ -133,6 +133,7 @@ Here's an overview of talks and workshops over the years — 75+ appearances acr
 
 ### Live streams
 * Co-hosted 100+ episodes of [Code Remix Weekly](https://www.youtube.com/@Moderne-and-OpenRewrite/streams) on all that was new in OpenRewrite and Moderne, from 2024 until the series wrapped up in 2026.
+* Live coding with Johannes Rabauer: [AI Assisted Java Modernization: Building OpenRewrite Recipes](https://www.youtube.com/watch?v=LpGguXsR93A) and [Who Uses Your Java API? Find Out with Moderne Code Search](https://www.youtube.com/watch?v=gKWXmxnFLNI).
 * JNation's [catch up to OpenRewrite, Moderne and the Commonhaus Foundation](https://www.youtube.com/watch?v=2ctX7a7WVCk).
 * Gradle's [Build Propulsion Lab at Devoxx France](https://twitter.com/i/broadcasts/1RDxlldrBWdxL).
 * Quarkus Insights #151: [Get ready for Quarkus 3.7+: Auto-migrate to Java 17+ now using OpenRewrite](https://youtube.com/live/BlJk1-SNv9s).
